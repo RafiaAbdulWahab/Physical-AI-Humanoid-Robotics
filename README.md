@@ -1,41 +1,57 @@
-# Website
+# Physical AI & Humanoid Robotics 🤖
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+An interactive, open-source technical documentation platform and digital knowledge base covering **Physical AI, Embodied Intelligence, and Humanoid Robotics** — integrated with an interactive AI research assistant/chatbot.
 
-## Installation
+🔗 **Live Documentation:** [https://RafiaAbdulWahab.github.io/Physical-AI-Humanoid-Robotics](https://RafiaAbdulWahab.github.io/Physical-AI-Humanoid-Robotics)
 
+---
+
+## 🌟 Key Features
+
+- **In-Depth Technical Curriculum:** Structured modules exploring humanoid kinematics, motor control, sensor fusion, spatial perception, and sim-to-real reinforcement learning.
+- **Embedded AI Chatbot:** An integrated conversational AI assistant embedded into the reader layout, enabling users to ask questions and query complex robotics concepts in real time.
+- **Modern Documentation UX:** Powered by Docusaurus with dark/light mode toggle, full-text search, responsive reading view, and rich Markdown/MDX component support.
+- **Spec-Driven Architecture:** Organized with clear design specifications, module breakdowns, and versioned documentation drafts.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Docusaurus](https://docusaurus.io/) (v3)
+- **Language:** TypeScript, JavaScript, MDX
+- **Styling:** Custom CSS Modules & Infima design system
+- **Deployment & CI/CD:** GitHub Pages automated build workflow
+
+---
+
+## 🚀 Quick Start (Local Development)
+
+### 1. Clone the repository
 ```bash
-yarn
-```
-
-## Local Development
-
-```bash
+git clone https://github.com/RafiaAbdulWahab/Physical-AI-Humanoid-Robotics.git
+cd Physical-AI-Humanoid-Robotics
+2. Install dependencies
+Bash
+yarn install
+# or: npm install
+3. Start local dev server
+Bash
 yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
+# or: npm run start
+The site will run live at http://localhost:3000.
+4. Build for production
+Bash
 yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+📂 Project Structure
+Text
+Physical-AI-Humanoid-Robotics/
+├── docs/                 # Core robotics documentation & textbook chapters
+├── blog/                 # Research notes & updates
+├── src/
+│   ├── components/       # Custom React & interactive chatbot UI components
+│   ├── pages/            # Landing page & custom routes
+│   └── css/              # Global luxury dark/light styles
+├── static/               # Media, diagrams & model assets
+└── docusaurus.config.ts  # Platform configuration & metadata
+📄 License
+This project is open-source under the MIT License.
