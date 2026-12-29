@@ -31,19 +31,15 @@ An interactive, open-source technical documentation platform and digital knowled
 git clone https://github.com/RafiaAbdulWahab/Physical-AI-Humanoid-Robotics.git
 cd Physical-AI-Humanoid-Robotics
 2. Install dependencies
-Bash
 yarn install
 # or: npm install
 3. Start local dev server
-Bash
 yarn start
 # or: npm run start
 The site will run live at http://localhost:3000.
 4. Build for production
-Bash
 yarn build
 📂 Project Structure
-Text
 Physical-AI-Humanoid-Robotics/
 ├── docs/                 # Core robotics documentation & textbook chapters
 ├── blog/                 # Research notes & updates
