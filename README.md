@@ -30,20 +30,31 @@ An interactive, open-source technical documentation platform and digital knowled
 ```bash
 git clone https://github.com/RafiaAbdulWahab/Physical-AI-Humanoid-Robotics.git
 cd Physical-AI-Humanoid-Robotics
+```
 
-2. Install dependencies
+### 2. Install dependencies
+```bash
 yarn install
 # or: npm install
+```
 
-3. Start local dev server
+### 3. Start local dev server
+```bash
 yarn start
 # or: npm run start
-The site will run live at http://localhost:3000.
+```
+The site will run live at `http://localhost:3000`.
 
-4. Build for production
+### 4. Build for production
+```bash
 yarn build
+```
 
-📂 Project Structure
+---
+
+## 📂 Project Structure
+
+```text
 Physical-AI-Humanoid-Robotics/
 ├── docs/                 # Core robotics documentation & textbook chapters
 ├── blog/                 # Research notes & updates
@@ -53,6 +64,10 @@ Physical-AI-Humanoid-Robotics/
 │   └── css/              # Global luxury dark/light styles
 ├── static/               # Media, diagrams & model assets
 └── docusaurus.config.ts  # Platform configuration & metadata
+```
 
-📄 License
+---
+
+## 📄 License
+
 This project is open-source under the MIT License.
